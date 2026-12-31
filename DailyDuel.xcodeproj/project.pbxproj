@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3D5C93A85F211C0357017606 /* MessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */; };
+		57B0033DE03795355EECD673 /* Table.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449DF171014764CCCD746EDD /* Table.swift */; };
+		73106F3CED61A51A2C3381A6 /* Duel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602DB5D3A28B07E889DBA19 /* Duel.swift */; };
+		96915F409BDABF708769BCF2 /* Duel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602DB5D3A28B07E889DBA19 /* Duel.swift */; };
+		9F0D3522EDF8817789BCA747 /* Table.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449DF171014764CCCD746EDD /* Table.swift */; };
+		BA984776805F9064CEDA2AB4 /* DuelMessages.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FAAF9C59DF4563C30D2BFA08 /* DailyDuelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CEDCA600C91174912D7BDC /* DailyDuelApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		16C5E22D40766FD18849B0FC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6FF3438916D4AE59D5308055 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAD7BAC465B1111750B94093;
+			remoteInfo = DuelMessages;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1C83922BA13FC58E2AE5E5A7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BA984776805F9064CEDA2AB4 /* DuelMessages.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1602DB5D3A28B07E889DBA19 /* Duel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Duel.swift; sourceTree = "<group>"; };
+		38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesViewController.swift; sourceTree = "<group>"; };
+		449DF171014764CCCD746EDD /* Table.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Table.swift; sourceTree = "<group>"; };
+		57CEDCA600C91174912D7BDC /* DailyDuelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyDuelApp.swift; sourceTree = "<group>"; };
+		6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DuelMessages.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		791B8394C7DEC251468D4BED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E5B248C71536A7818B4D6166 /* DailyDuel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DailyDuel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2907A79E0BABD92EE3DA6829 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				57CEDCA600C91174912D7BDC /* DailyDuelApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4D2B07C754D06543FB335F65 /* Messages */ = {
+			isa = PBXGroup;
+			children = (
+				791B8394C7DEC251468D4BED /* Info.plist */,
+				38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */,
+			);
+			path = Messages;
+			sourceTree = "<group>";
+		};
+		631DCCD47D6335AE5007D253 = {
+			isa = PBXGroup;
+			children = (
+				2907A79E0BABD92EE3DA6829 /* App */,
+				4D2B07C754D06543FB335F65 /* Messages */,
+				B9411456B8CC250D9D13B7FD /* Shared */,
+				EAA67A386911932ED5274FE5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B9411456B8CC250D9D13B7FD /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1602DB5D3A28B07E889DBA19 /* Duel.swift */,
+				449DF171014764CCCD746EDD /* Table.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		EAA67A386911932ED5274FE5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E5B248C71536A7818B4D6166 /* DailyDuel.app */,
+				6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CABEF010A6960291A58BB36F /* DailyDuel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BBE60F3AAF4B721D4D68522 /* Build configuration list for PBXNativeTarget "DailyDuel" */;
+			buildPhases = (
+				B3CDDC4DBFD44511B71D4979 /* Sources */,
+				1C83922BA13FC58E2AE5E5A7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9CB1102B37E66C7F460DCDAB /* PBXTargetDependency */,
+			);
+			name = DailyDuel;
+			packageProductDependencies = (
+			);
+			productName = DailyDuel;
+			productReference = E5B248C71536A7818B4D6166 /* DailyDuel.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAD7BAC465B1111750B94093 /* DuelMessages */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ADF8A44E331E35071C078B1 /* Build configuration list for PBXNativeTarget "DuelMessages" */;
+			buildPhases = (
+				A6757963D7627AF7D7DD80F5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DuelMessages;
+			packageProductDependencies = (
+			);
+			productName = DuelMessages;
+			productReference = 6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */;
+			productType = "com.apple.product-type.app-extension.messages";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6FF3438916D4AE59D5308055 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 24410148E69C48F2402B9AF2 /* Build configuration list for PBXProject "DailyDuel" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 631DCCD47D6335AE5007D253;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EAA67A386911932ED5274FE5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CABEF010A6960291A58BB36F /* DailyDuel */,
+				FAD7BAC465B1111750B94093 /* DuelMessages */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A6757963D7627AF7D7DD80F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96915F409BDABF708769BCF2 /* Duel.swift in Sources */,
+				3D5C93A85F211C0357017606 /* MessagesViewController.swift in Sources */,
+				57B0033DE03795355EECD673 /* Table.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CDDC4DBFD44511B71D4979 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAAF9C59DF4563C30D2BFA08 /* DailyDuelApp.swift in Sources */,
+				73106F3CED61A51A2C3381A6 /* Duel.swift in Sources */,
+				9F0D3522EDF8817789BCA747 /* Table.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9CB1102B37E66C7F460DCDAB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAD7BAC465B1111750B94093 /* DuelMessages */;
+			targetProxy = 16C5E22D40766FD18849B0FC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		052541DA4BBC1C98FA890AA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		06D61EAD8295B9EFE3352C59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhi.DailyDuel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		603D451D42910EF5C7F1CE44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhi.DailyDuel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A79957EF812180ED7B229469 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BE75E0788A85E51BAB2EBC51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				INFOPLIST_FILE = Messages/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhi.DailyDuel.Messages;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F6BB3EB744E3B35955DA2E87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				INFOPLIST_FILE = Messages/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhi.DailyDuel.Messages;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24410148E69C48F2402B9AF2 /* Build configuration list for PBXProject "DailyDuel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052541DA4BBC1C98FA890AA2 /* Debug */,
+				A79957EF812180ED7B229469 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3ADF8A44E331E35071C078B1 /* Build configuration list for PBXNativeTarget "DuelMessages" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE75E0788A85E51BAB2EBC51 /* Debug */,
+				F6BB3EB744E3B35955DA2E87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3BBE60F3AAF4B721D4D68522 /* Build configuration list for PBXNativeTarget "DailyDuel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06D61EAD8295B9EFE3352C59 /* Debug */,
+				603D451D42910EF5C7F1CE44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6FF3438916D4AE59D5308055 /* Project object */;
+}
