@@ -62,6 +62,20 @@
       "idiom": "ipad",
       "scale": "2x",
       "size": "74x55"
+    },
+    {
+      "size": "27x20",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "filename": "duel-small@2x.png"
+    },
+    {
+      "size": "27x20",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "filename": "duel-small@3x.png"
     }
   ],
   "info": {
