@@ -84,7 +84,7 @@ struct Challenge: Equatable {
     }
     func comparison(_ mine: Int?) -> String? {
         guard let score else { return nil }
-        guard let mine else { return "Friend • \(score) tries  /  Solve to compare" }
+        guard let mine else { return "Friend • \(score) \(score == 1 ? "try" : "tries")  /  Solve to compare" }
         let result = score == mine ? "Tie" : (mine < score ? "You win" : "Friend wins")
         return "\(result)  •  You \(mine)  /  Friend \(score)"
     }

@@ -77,7 +77,7 @@ struct Table: View {
         } label: {
             VStack(spacing: 0) {
                 Cover(match: game.match).frame(height: 112)
-                Text(game.duel.score.map { "Solved • \($0) tries →" } ?? "Play today’s puzzle →")
+                Text(game.duel.score.map { "Solved • \($0) \($0 == 1 ? "try" : "tries") →" } ?? "Play today’s puzzle →")
                     .font(.headline).foregroundStyle(ink)
                     .frame(maxWidth: .infinity).padding(10).background(mint)
             }.clipShape(RoundedRectangle(cornerRadius: 18))

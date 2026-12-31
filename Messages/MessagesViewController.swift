@@ -19,16 +19,19 @@ final class MessagesViewController: MSMessagesAppViewController {
     override func willBecomeActive(with conversation: MSConversation) {
         super.willBecomeActive(with: conversation)
         loadViewIfNeeded()
-        route(conversation.selectedMessage)
+        route(conversation.selectedMessage, in: conversation)
     }
 
     override func didSelect(_ message: MSMessage, conversation: MSConversation) {
-        route(message)
+        route(message, in: conversation)
     }
 
-    private func route(_ message: MSMessage?) {
+    private func route(_ message: MSMessage?, in conversation: MSConversation) {
         game.notice = ""
-        let challenge = message?.url.flatMap(Challenge.init(url:))
+        var challenge = message?.url.flatMap(Challenge.init(url:))
+        if let match = challenge?.match, message?.senderParticipantIdentifier == conversation.localParticipantIdentifier {
+            challenge = Challenge(match)
+        }
         game.start(challenge, open: challenge != nil)
         if game.open { requestPresentationStyle(.expanded) }
         else if message != nil { game.notice = "This challenge version is unavailable." }

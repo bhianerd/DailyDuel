@@ -33,7 +33,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Annotate Swift issues
-        run: docker run --rm -v "$PWD:/work:ro" -w /work ghcr.io/realm/swiftlint:0.59.1 swiftlint lint --no-cache --strict --reporter github-actions-logging
+        run: docker run --rm -v "$PWD:/work:ro" -w /work ghcr.io/realm/swiftlint:0.59.1@sha256:4002261af030eebefc377b8b5e429a3b553023d6b91cd6ea0d874d4cdaa1eaf8 swiftlint lint --no-cache --strict --reporter github-actions-logging
 
   testflight:
     name: TestFlight upload

@@ -19,7 +19,8 @@ final class PracticeTests: XCTestCase {
             add(shot)
         }
         XCTAssertTrue(app.buttons["practice-0"].waitForExistence(timeout: 10))
-        XCTContext.runActivity(named: "DuelRecordingStart") { _ in sleep(2) }
+        print("DuelRecordingStart")
+        sleep(2)
         tap("practice-0")
         XCTAssertTrue(app.buttons["Fissure"].waitForExistence(timeout: 5))
         capture("DailyDuel-board")
@@ -34,7 +35,7 @@ final class PracticeTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["0 LP"].exists)
         capture("DailyDuel-solved")
         sleep(2)
-        XCTContext.runActivity(named: "DuelRecordingFinish") { _ in }
+        print("DuelRecordingFinish")
         sleep(1)
     }
 }
