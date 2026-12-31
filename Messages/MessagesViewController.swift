@@ -28,8 +28,8 @@ final class MessagesViewController: MSMessagesAppViewController {
 
     private func route(_ message: MSMessage?) {
         game.notice = ""
-        game.incoming = message?.url.flatMap(Challenge.init(url:))
-        game.open = game.incoming != nil
+        let challenge = message?.url.flatMap(Challenge.init(url:))
+        game.start(challenge, open: challenge != nil)
         if game.open { requestPresentationStyle(.expanded) }
         else if message != nil { game.notice = "This challenge version is unavailable." }
     }
@@ -40,8 +40,8 @@ final class MessagesViewController: MSMessagesAppViewController {
             return
         }
         let layout = MSMessageTemplateLayout()
-        layout.image = ImageRenderer(content: Cover().frame(width: 600, height: 300).scaleEffect(1.5)).uiImage
-        layout.caption = "DailyDuel • " + Challenge.title
+        layout.image = ImageRenderer(content: Cover(match: challenge.match).frame(width: 600, height: 300).scaleEffect(1.5)).uiImage
+        layout.caption = "DailyDuel • " + challenge.match.puzzle.title
         layout.subcaption = challenge.caption
         let message = MSMessage()
         message.url = challenge.url

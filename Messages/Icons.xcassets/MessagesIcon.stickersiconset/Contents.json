@@ -1,0 +1,71 @@
+{
+  "images": [
+    {
+      "filename": "duel-1.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "32x24"
+    },
+    {
+      "filename": "duel-2.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "size": "32x24"
+    },
+    {
+      "filename": "duel-3.png",
+      "idiom": "ios-marketing",
+      "platform": "ios",
+      "scale": "1x",
+      "size": "1024x768"
+    },
+    {
+      "filename": "duel-4.png",
+      "idiom": "iphone",
+      "scale": "2x",
+      "size": "29x29"
+    },
+    {
+      "filename": "duel-5.png",
+      "idiom": "iphone",
+      "scale": "3x",
+      "size": "29x29"
+    },
+    {
+      "filename": "duel-6.png",
+      "idiom": "iphone",
+      "scale": "2x",
+      "size": "60x45"
+    },
+    {
+      "filename": "duel-7.png",
+      "idiom": "iphone",
+      "scale": "3x",
+      "size": "60x45"
+    },
+    {
+      "filename": "duel-9.png",
+      "idiom": "ipad",
+      "scale": "2x",
+      "size": "29x29"
+    },
+    {
+      "filename": "duel-11.png",
+      "idiom": "ipad",
+      "scale": "2x",
+      "size": "67x50"
+    },
+    {
+      "filename": "duel-12.png",
+      "idiom": "ipad",
+      "scale": "2x",
+      "size": "74x55"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

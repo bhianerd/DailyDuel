@@ -2,7 +2,7 @@ import XCTest
 
 final class PracticeTests: XCTestCase {
     @MainActor
-    func testBreakTheTide() throws {
+    func testOverTheLine() throws {
         continueAfterFailure = false
         let app = XCUIApplication()
         app.launch()
@@ -18,17 +18,23 @@ final class PracticeTests: XCTestCase {
             shot.lifetime = .keepAlways
             add(shot)
         }
-        tap("play")
-        XCTAssertTrue(app.buttons["spell"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["practice-0"].waitForExistence(timeout: 10))
+        XCTContext.runActivity(named: "DuelRecordingStart") { _ in sleep(2) }
+        tap("practice-0")
+        XCTAssertTrue(app.buttons["Fissure"].waitForExistence(timeout: 5))
         capture("DailyDuel-board")
-        tap("spell")
-        tap("Tide Guard")
-        tap("Ember Fox")
-        tap("attack")
-        tap("Sun Kite")
-        tap("attack")
+        tap("Fissure")
+        tap("Rush Recklessly")
+        tap("ally-Vorse Raider")
+        tap("ally-Vorse Raider")
+        tap("foe-Alexandrite Dragon")
+        tap("ally-Luster Dragon")
+        tap("direct")
         XCTAssertTrue(app.staticTexts["Victory in one turn!"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["0 LP"].exists)
         capture("DailyDuel-solved")
+        sleep(2)
+        XCTContext.runActivity(named: "DuelRecordingFinish") { _ in }
+        sleep(1)
     }
 }

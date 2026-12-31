@@ -8,3 +8,7 @@ xcuserdata/
 *.pem
 *.key
 DerivedData/
+screenshots/
+__pycache__/
+*.xcresult/
+*.p8

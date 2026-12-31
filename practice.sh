@@ -8,9 +8,12 @@ import json, sys
 devices = [(runtime, d) for runtime, group in json.load(sys.stdin)["devices"].items()
            if ".iOS-" in runtime for d in group if d["name"].startswith("iPhone")]
 print(max(devices, key=lambda x: (x[1]["name"]=="iPhone 17", x[0], x[1]["name"]))[1]["udid"])')
-xcodebuild test -project DailyDuel.xcodeproj -scheme DailyDuel -destination "platform=iOS Simulator,id=$device" \
-  -derivedDataPath .build/Xcode -parallel-testing-enabled NO -resultBundlePath .build/Practice.xcresult \
+xcodebuild build-for-testing -project DailyDuel.xcodeproj -scheme DailyDuel -destination "platform=iOS Simulator,id=$device" \
+  -derivedDataPath .build/Xcode -parallel-testing-enabled NO \
   CODE_SIGNING_ALLOWED=NO -quiet
+mkdir -p screenshots
+python3 record.py "$device"
+test -s screenshots/DailyDuel.mp4
 xcrun xcresulttool export attachments --path .build/Practice.xcresult --output-path .build/attachments
 python3 - <<'PY'
 import json, pathlib, subprocess

@@ -9,11 +9,13 @@
 /* Begin PBXBuildFile section */
 		3D5C93A85F211C0357017606 /* MessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */; };
 		46B60F1A0D51C6B0FE140644 /* PracticeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144C9C3C615AA465F28FE22E /* PracticeTests.swift */; };
+		4EDC450EDA82F1E9D741B16E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6DAC343D2FFE64B6968357F0 /* Assets.xcassets */; };
 		57B0033DE03795355EECD673 /* Table.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449DF171014764CCCD746EDD /* Table.swift */; };
 		73106F3CED61A51A2C3381A6 /* Duel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602DB5D3A28B07E889DBA19 /* Duel.swift */; };
 		96915F409BDABF708769BCF2 /* Duel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602DB5D3A28B07E889DBA19 /* Duel.swift */; };
 		9F0D3522EDF8817789BCA747 /* Table.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449DF171014764CCCD746EDD /* Table.swift */; };
 		BA984776805F9064CEDA2AB4 /* DuelMessages.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E8596F07762FD9BCA026B8D1 /* Icons.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CFE0A1D1CE8787CC44E9956 /* Icons.xcassets */; };
 		FAAF9C59DF4563C30D2BFA08 /* DailyDuelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CEDCA600C91174912D7BDC /* DailyDuelApp.swift */; };
 /* End PBXBuildFile section */
 
@@ -56,7 +58,9 @@
 		449DF171014764CCCD746EDD /* Table.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Table.swift; sourceTree = "<group>"; };
 		57CEDCA600C91174912D7BDC /* DailyDuelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyDuelApp.swift; sourceTree = "<group>"; };
 		6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DuelMessages.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DAC343D2FFE64B6968357F0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		791B8394C7DEC251468D4BED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9CFE0A1D1CE8787CC44E9956 /* Icons.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Icons.xcassets; sourceTree = "<group>"; };
 		E5B248C71536A7818B4D6166 /* DailyDuel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DailyDuel.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -64,6 +68,7 @@
 		2907A79E0BABD92EE3DA6829 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				6DAC343D2FFE64B6968357F0 /* Assets.xcassets */,
 				57CEDCA600C91174912D7BDC /* DailyDuelApp.swift */,
 			);
 			path = App;
@@ -72,6 +77,7 @@
 		4D2B07C754D06543FB335F65 /* Messages */ = {
 			isa = PBXGroup;
 			children = (
+				9CFE0A1D1CE8787CC44E9956 /* Icons.xcassets */,
 				791B8394C7DEC251468D4BED /* Info.plist */,
 				38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */,
 			);
@@ -124,6 +130,7 @@
 			buildConfigurationList = 3BBE60F3AAF4B721D4D68522 /* Build configuration list for PBXNativeTarget "DailyDuel" */;
 			buildPhases = (
 				B3CDDC4DBFD44511B71D4979 /* Sources */,
+				407C7B46A8381EEFC2B3BA5A /* Resources */,
 				1C83922BA13FC58E2AE5E5A7 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
@@ -161,6 +168,7 @@
 			buildConfigurationList = 3ADF8A44E331E35071C078B1 /* Build configuration list for PBXNativeTarget "DuelMessages" */;
 			buildPhases = (
 				A6757963D7627AF7D7DD80F5 /* Sources */,
+				F32F1728CE98DC24F4EB682C /* Resources */,
 			);
 			buildRules = (
 			);
@@ -207,6 +215,25 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		407C7B46A8381EEFC2B3BA5A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EDC450EDA82F1E9D741B16E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F32F1728CE98DC24F4EB682C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8596F07762FD9BCA026B8D1 /* Icons.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		A6757963D7627AF7D7DD80F5 /* Sources */ = {
@@ -452,7 +479,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
-				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				ASSETCATALOG_COMPILER_APPICON_NAME = MessagesIcon;
 				INFOPLIST_FILE = Messages/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -470,7 +497,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
-				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				ASSETCATALOG_COMPILER_APPICON_NAME = MessagesIcon;
 				INFOPLIST_FILE = Messages/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

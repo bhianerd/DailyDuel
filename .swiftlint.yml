@@ -1,0 +1,11 @@
+included: [App, Messages, Shared, UITests, Tests]
+only_rules:
+  - duplicate_imports
+  - empty_count
+  - force_cast
+  - force_try
+  - unused_optional_binding
+  - unused_closure_parameter
+  - unneeded_break_in_switch
+  - identical_operands
+  - return_arrow_whitespace
