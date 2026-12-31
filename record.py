@@ -1,6 +1,8 @@
 """Record only the foreground playthrough on the isolated Actions runner."""
 import os
 import signal
+import socket
+import re
 import subprocess
 import sys
 
@@ -15,9 +17,19 @@ with subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
     try:
         for line in test.stdout:
             print(line, end="", flush=True)
-            if "DuelRecordingStart" in line and recorder is None:
+            start = re.search(r"DuelRecordingStart (\d+)", line)
+            if start and recorder is None:
                 recorder = subprocess.Popen(["xcrun", "simctl", "io", device, "recordVideo",
-                                             "--codec=h264", "screenshots/DailyDuel.mp4"])
+                                             "--codec=h264", "screenshots/DailyDuel.mp4"],
+                                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+                for event in recorder.stdout:
+                    print(event, end="", flush=True)
+                    if "Recording started" in event:
+                        port = int(start[1])
+                        if 49152 <= port <= 65535:
+                            with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:
+                                sock.sendto(bytes([1]), ("127.0.0.1", port))
+                        break
             elif "DuelRecordingFinish" in line and recorder is not None:
                 recorder.send_signal(signal.SIGINT)
                 recorder.wait(timeout=30)

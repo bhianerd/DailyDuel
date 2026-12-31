@@ -19,7 +19,14 @@ auth=(-allowProvisioningUpdates -authenticationKeyPath "$out/auth.p8" -authentic
 xcodebuild -quiet -project DailyDuel.xcodeproj -scheme DailyDuel -configuration Release \
     -destination 'generic/platform=iOS' -archivePath "$out/DailyDuel.xcarchive" \
     DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Automatic CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
-    "${auth[@]}" archive
+    CODE_SIGNING_ALLOWED=NO archive
+# Keep runner keychains free of development identities. Apple signs at export.
+app="$out/DailyDuel.xcarchive/Products/Applications/DailyDuel.app"
+for bundle in "$app/PlugIns/DuelMessages.appex" "$app"; do
+    identifier=$(plutil -extract CFBundleIdentifier raw "$bundle/Info.plist")
+    codesign --force --sign - --identifier "$identifier" "$bundle"
+    codesign -dv "$bundle" 2>&1 | grep -F "Identifier=$identifier"
+done
 cat > "$out/options.plist" <<PLIST
 <plist version="1.0"><dict>
 <key>method</key><string>app-store-connect</string>

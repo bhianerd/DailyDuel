@@ -1,6 +1,34 @@
 import XCTest
+import Darwin
 
 final class PracticeTests: XCTestCase {
+    // The simulator shares loopback with the hosted Mac. Bind an ephemeral port
+    // so the recorder can signal readiness without a timer or polling.
+    private func awaitRecording() throws {
+        let fd = socket(AF_INET, SOCK_DGRAM, 0)
+        guard fd >= 0 else { throw POSIXError(.EIO) }
+        defer { close(fd) }
+        var address = sockaddr_in()
+        address.sin_len = UInt8(MemoryLayout<sockaddr_in>.size)
+        address.sin_family = sa_family_t(AF_INET)
+        address.sin_addr.s_addr = inet_addr("127.0.0.1")
+        var size = socklen_t(MemoryLayout<sockaddr_in>.size)
+        try withUnsafeMutablePointer(to: &address) { pointer in
+            try pointer.withMemoryRebound(to: sockaddr.self, capacity: 1) { addr in
+                guard Darwin.bind(fd, addr, size) == 0, getsockname(fd, addr, &size) == 0 else {
+                    throw POSIXError(.EADDRNOTAVAIL)
+                }
+            }
+        }
+        var timeout = timeval(tv_sec: 70, tv_usec: 0)
+        guard setsockopt(fd, SOL_SOCKET, SO_RCVTIMEO, &timeout, socklen_t(MemoryLayout<timeval>.size)) == 0 else {
+            throw POSIXError(.EINVAL)
+        }
+        print("DuelRecordingStart \(UInt16(bigEndian: address.sin_port))")
+        var byte: UInt8 = 0
+        guard recv(fd, &byte, 1, 0) == 1, byte == 1 else { throw POSIXError(.ETIMEDOUT) }
+    }
+
     @MainActor
     func testOverTheLine() throws {
         continueAfterFailure = false
@@ -22,9 +50,13 @@ final class PracticeTests: XCTestCase {
         tap("practice-0")
         XCTAssertTrue(app.buttons["Fissure"].waitForExistence(timeout: 5))
         capture("DailyDuel-board")
-        print("DuelRecordingStart")
-        // A cold hosted recorder took 14 seconds to attach on iOS 26.
-        sleep(20)
+        let host = ProcessInfo.processInfo.environment["SIMULATOR_HOST_HOME"] ?? NSHomeDirectory()
+        if URL(fileURLWithPath: host).pathComponents.contains("runner") {
+            try awaitRecording()
+        } else {
+            print("DuelRecordingStart 0")
+        }
+        sleep(2)
         tap("Fissure")
         tap("Rush Recklessly")
         tap("ally-Vorse Raider")
