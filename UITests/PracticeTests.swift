@@ -19,11 +19,12 @@ final class PracticeTests: XCTestCase {
             add(shot)
         }
         XCTAssertTrue(app.buttons["practice-0"].waitForExistence(timeout: 10))
-        print("DuelRecordingStart")
-        sleep(2)
         tap("practice-0")
         XCTAssertTrue(app.buttons["Fissure"].waitForExistence(timeout: 5))
         capture("DailyDuel-board")
+        print("DuelRecordingStart")
+        // A cold hosted recorder took 14 seconds to attach on iOS 26.
+        sleep(20)
         tap("Fissure")
         tap("Rush Recklessly")
         tap("ally-Vorse Raider")
@@ -34,7 +35,7 @@ final class PracticeTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["Victory in one turn!"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["0 LP"].exists)
         capture("DailyDuel-solved")
-        sleep(2)
+        sleep(4)
         print("DuelRecordingFinish")
         sleep(1)
     }
