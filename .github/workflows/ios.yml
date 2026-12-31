@@ -10,6 +10,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Exercise the WebAssembly engine
+        run: node Tests/web.cjs
       - name: Check puzzle logic
         run: bash test.sh
       - name: Build app and Messages extension without signing

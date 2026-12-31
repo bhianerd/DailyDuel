@@ -9,11 +9,21 @@ import SwiftUI
     @Published var open = false
     @Published var incoming: Challenge?
     @Published var notice = ""
+    @Published var tournament: TournamentLink?
+    var insertTournament: ((TournamentLink) -> Void)?
+    func showTournament(_ link: TournamentLink) {
+        notice = ""
+        incoming = nil
+        open = true
+        tournament = link
+        expand?()
+    }
     var expand: (() -> Void)?
     var insert: ((Challenge) -> Void)?
     var puzzle: Puzzle { practice.map { Puzzle.all[$0] } ?? match.puzzle }
     func start(_ challenge: Challenge? = nil, practice index: Int? = nil, open show: Bool = true) {
         notice = ""
+        tournament = nil
         practice = index
         incoming = challenge
         match = challenge?.match ?? .today()
@@ -27,6 +37,14 @@ struct Table: View {
     @Environment(\.scenePhase) var phase
 
     var body: some View {
+        if let tournament = game.tournament {
+            TournamentScreen(game: game, link: tournament).id(tournament.url)
+        } else {
+            nativeMenu
+        }
+    }
+
+    private var nativeMenu: some View {
         ScrollView {
             VStack(spacing: 8) {
                 if game.open {
@@ -54,8 +72,20 @@ struct Table: View {
             }.clipShape(.rect(cornerRadius: 6))
                 .overlay(RoundedRectangle(cornerRadius: 6).stroke(.white.opacity(0.25)))
         }.buttonStyle(.plain).accessibilityIdentifier("play")
+        Button { game.showTournament(TournamentLink()) } label: {
+            HStack(spacing: 12) {
+                Image(systemName: "trophy.fill").foregroundStyle(.yellow).frame(width: 32)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("FROM A REAL MATCH  /  100th YCS").font(.duel(10)).opacity(0.8)
+                    Text("The last draw").font(.duel(18, .heavy))
+                }
+                Spacer()
+                Image(systemName: "play.fill")
+            }.padding(12).background(Color.sky.opacity(0.18), in: .rect(cornerRadius: 6))
+                .overlay(RoundedRectangle(cornerRadius: 6).stroke(Color.sky.opacity(0.6)))
+        }.buttonStyle(.plain).accessibilityIdentifier("last-draw")
         if let insert = game.insert {
-            Button("Challenge a friend") { insert(Challenge(.today())) }
+            Button("Share today’s puzzle") { insert(Challenge(.today())) }
                 .buttonStyle(DuelButton()).padding(.vertical, 8)
         } else {
             Text("Challenge friends from + in Messages. Practice scores stay here.")

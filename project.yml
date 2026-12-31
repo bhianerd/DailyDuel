@@ -12,7 +12,12 @@ targets:
   DailyDuel:
     type: application
     platform: iOS
-    sources: [App, Shared]
+    sources:
+      - App
+      - Shared
+      - path: docs
+        type: folder
+        buildPhase: resources
     settings:
       PRODUCT_BUNDLE_IDENTIFIER: com.abhi.DailyDuel
       ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
@@ -27,7 +32,12 @@ targets:
   DuelMessages:
     type: com.apple.product-type.app-extension.messages
     platform: iOS
-    sources: [Messages, Shared]
+    sources:
+      - Messages
+      - Shared
+      - path: docs
+        type: folder
+        buildPhase: resources
     settings:
       PRODUCT_BUNDLE_IDENTIFIER: com.abhi.DailyDuel.Messages
       ASSETCATALOG_COMPILER_APPICON_NAME: MessagesIcon

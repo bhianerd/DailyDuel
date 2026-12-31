@@ -82,4 +82,13 @@ expect(base == "https://dailyduel.example/v2/21000/0")
 for suffix in ["?tries=-1", "?tries=0", "?tries=3&move=fox", "0", "?tries=abc"] {
     expect(Challenge(url: URL(string: base + suffix)!) == nil)
 }
+for value in [nil, 1, 2, 999999] as [Int?] {
+    let link = TournamentLink(score: value)
+    expect(TournamentLink(url: link.url) == link)
+    expect(Challenge(url: link.url) == nil)
+}
+for suffix in ["#tries=0", "#tries=-1", "#tries=1000000", "#tries=1&move=gift", "?tries=1", "other/"] {
+    expect(TournamentLink(url: URL(string: TournamentLink.page.absoluteString + suffix)!) == nil)
+}
+expect(TournamentLink(url: URL(string: "https://example.org/DailyDuel/#tries=1")!) == nil)
 print("\(checks) checks passed")

@@ -30,6 +30,34 @@ final class PracticeTests: XCTestCase {
     }
 
     @MainActor
+    func testTournamentWebDuel() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launch()
+        let play = app.buttons["last-draw"]
+        XCTAssertTrue(play.waitForExistence(timeout: 10))
+        play.tap()
+        let web = app.webViews.firstMatch
+        XCTAssertTrue(web.waitForExistence(timeout: 10))
+        func tapCard(_ name: String) {
+            let match = NSPredicate(format: "label BEGINSWITH %@", name)
+            let button = web.buttons.matching(match).firstMatch
+            XCTAssertTrue(button.waitForExistence(timeout: 22), "Missing \(name)")
+            button.tap()
+        }
+        tapCard("Effect Veiler")
+        tapCard("Creature Swap")
+        tapCard("T.G. Rush Rhino")
+        tapCard("Effect Veiler")
+        let victory = web.descendants(matching: .any)
+            .matching(NSPredicate(format: "label CONTAINS %@", "Victory in one turn")).firstMatch
+        XCTAssertTrue(victory.waitForExistence(timeout: 8))
+        XCTAssertFalse(web.buttons["Share result"].exists)
+        app.buttons["leave-tournament"].tap()
+        XCTAssertTrue(play.waitForExistence(timeout: 5))
+    }
+
+    @MainActor
     func testOverTheLine() throws {
         continueAfterFailure = false
         let app = XCUIApplication()

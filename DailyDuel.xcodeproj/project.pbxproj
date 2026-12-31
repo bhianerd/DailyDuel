@@ -14,6 +14,7 @@
 		1F22EC38EB2D8734606F76BE /* NunitoSans.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 523F02343D0E064B1C2D6874 /* NunitoSans.ttf */; };
 		3037747E1625F4693D5D6AC5 /* Board.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B903D014D286F75842367C /* Board.swift */; };
 		3D5C93A85F211C0357017606 /* MessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */; };
+		42B806A5684986E4D3D038D1 /* TournamentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6E871977BE4DE1CF558A5FC /* TournamentScreen.swift */; };
 		46B60F1A0D51C6B0FE140644 /* PracticeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144C9C3C615AA465F28FE22E /* PracticeTests.swift */; };
 		4EDC450EDA82F1E9D741B16E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6DAC343D2FFE64B6968357F0 /* Assets.xcassets */; };
 		5193F08D0B3F4F7BC3F7E41B /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 20142E37B0148F92A0D8AD95 /* OFL.txt */; };
@@ -25,9 +26,12 @@
 		91EF375224E0A2786A339B4E /* Board.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B903D014D286F75842367C /* Board.swift */; };
 		96915F409BDABF708769BCF2 /* Duel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602DB5D3A28B07E889DBA19 /* Duel.swift */; };
 		9F0D3522EDF8817789BCA747 /* Table.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449DF171014764CCCD746EDD /* Table.swift */; };
+		B24C4CABC2194511571EB96F /* docs in Resources */ = {isa = PBXBuildFile; fileRef = 2E418CE00FD44982E1C49E45 /* docs */; };
 		BA984776805F9064CEDA2AB4 /* DuelMessages.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BEFE52259BFA265B93998760 /* docs in Resources */ = {isa = PBXBuildFile; fileRef = 2E418CE00FD44982E1C49E45 /* docs */; };
 		DC899C60FDFADA8850C242F6 /* Doodles.png in Resources */ = {isa = PBXBuildFile; fileRef = 37EE527F68C9E8080220BCD9 /* Doodles.png */; };
 		E8596F07762FD9BCA026B8D1 /* Icons.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CFE0A1D1CE8787CC44E9956 /* Icons.xcassets */; };
+		EB1655BA0427DD4CE8887E56 /* TournamentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6E871977BE4DE1CF558A5FC /* TournamentScreen.swift */; };
 		FAAF9C59DF4563C30D2BFA08 /* DailyDuelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CEDCA600C91174912D7BDC /* DailyDuelApp.swift */; };
 /* End PBXBuildFile section */
 
@@ -67,6 +71,7 @@
 		144C9C3C615AA465F28FE22E /* PracticeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeTests.swift; sourceTree = "<group>"; };
 		1602DB5D3A28B07E889DBA19 /* Duel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Duel.swift; sourceTree = "<group>"; };
 		20142E37B0148F92A0D8AD95 /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		2E418CE00FD44982E1C49E45 /* docs */ = {isa = PBXFileReference; lastKnownFileType = folder; path = docs; sourceTree = SOURCE_ROOT; };
 		37EE527F68C9E8080220BCD9 /* Doodles.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Doodles.png; sourceTree = "<group>"; };
 		38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesViewController.swift; sourceTree = "<group>"; };
 		449DF171014764CCCD746EDD /* Table.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Table.swift; sourceTree = "<group>"; };
@@ -80,6 +85,7 @@
 		B72FAF95BA388A941839BA1E /* Boar.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Boar.png; sourceTree = "<group>"; };
 		D6F56A3CDF79872715AFFA87 /* Art.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Art.swift; sourceTree = "<group>"; };
 		E5B248C71536A7818B4D6166 /* DailyDuel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DailyDuel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6E871977BE4DE1CF558A5FC /* TournamentScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TournamentScreen.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -105,6 +111,7 @@
 		631DCCD47D6335AE5007D253 = {
 			isa = PBXGroup;
 			children = (
+				2E418CE00FD44982E1C49E45 /* docs */,
 				2907A79E0BABD92EE3DA6829 /* App */,
 				4D2B07C754D06543FB335F65 /* Messages */,
 				B9411456B8CC250D9D13B7FD /* Shared */,
@@ -124,6 +131,7 @@
 				523F02343D0E064B1C2D6874 /* NunitoSans.ttf */,
 				20142E37B0148F92A0D8AD95 /* OFL.txt */,
 				449DF171014764CCCD746EDD /* Table.swift */,
+				E6E871977BE4DE1CF558A5FC /* TournamentScreen.swift */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
@@ -250,6 +258,7 @@
 				DC899C60FDFADA8850C242F6 /* Doodles.png in Resources */,
 				1F22EC38EB2D8734606F76BE /* NunitoSans.ttf in Resources */,
 				91C307DC2C25ADC94D63E8CD /* OFL.txt in Resources */,
+				B24C4CABC2194511571EB96F /* docs in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -262,6 +271,7 @@
 				E8596F07762FD9BCA026B8D1 /* Icons.xcassets in Resources */,
 				17DE9594702D4B835911488F /* NunitoSans.ttf in Resources */,
 				5193F08D0B3F4F7BC3F7E41B /* OFL.txt in Resources */,
+				BEFE52259BFA265B93998760 /* docs in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -277,6 +287,7 @@
 				96915F409BDABF708769BCF2 /* Duel.swift in Sources */,
 				3D5C93A85F211C0357017606 /* MessagesViewController.swift in Sources */,
 				57B0033DE03795355EECD673 /* Table.swift in Sources */,
+				42B806A5684986E4D3D038D1 /* TournamentScreen.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -289,6 +300,7 @@
 				FAAF9C59DF4563C30D2BFA08 /* DailyDuelApp.swift in Sources */,
 				73106F3CED61A51A2C3381A6 /* Duel.swift in Sources */,
 				9F0D3522EDF8817789BCA747 /* Table.swift in Sources */,
+				EB1655BA0427DD4CE8887E56 /* TournamentScreen.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

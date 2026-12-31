@@ -189,3 +189,29 @@ struct Duel: Codable {
         return value
     }
 }
+
+/// Permanent URL for Round 10, Duel 1 of the 100th YCS. Only a score may travel with it.
+struct TournamentLink: Equatable {
+    static let page = URL(string: "https://bhianerd.github.io/DailyDuel/")!
+    var score: Int?
+    init(score: Int? = nil) { self.score = score }
+    var url: URL {
+        guard let score else { return Self.page }
+        var parts = URLComponents(url: Self.page, resolvingAgainstBaseURL: false)!
+        parts.fragment = "tries=\(score)"
+        return parts.url!
+    }
+
+    init?(url: URL) {
+        if url == Self.page { self.init(); return }
+        guard let fragment = url.fragment, fragment.hasPrefix("tries="),
+              let value = Int(fragment.dropFirst(6)), (1...999999).contains(value) else { return nil }
+        self.init(score: value)
+        guard url.absoluteString == self.url.absoluteString else { return nil }
+    }
+
+    var caption: String {
+        guard let score else { return "Both players have 1,600 LP. Can you win this turn?" }
+        return "Solved in \(score) \(score == 1 ? "try" : "tries"). Your turn!"
+    }
+}

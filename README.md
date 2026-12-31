@@ -6,9 +6,17 @@ An unofficial collection of original one-turn Yu-Gi-Oh! puzzles for iOS 17+ and 
 
 Open DailyDuel.xcodeproj, choose DailyDuel and run on iPhone 17. For a device, select your Apple team on the app and extension targets. For a two-person test, install the same build on both devices.
 
-In Messages, open + and choose DailyDuel. Tap Challenge a friend to insert a draft or play first and share your result. Tap a received message to reopen that exact UTC day's board. After both solves, fewer tries wins. Send your result back for the other player to compare. Each result includes only the version, UTC day, board number and try count. The reserved .example URL is an internal payload with no web fallback. Results are self-reported. The extension compares a received score with its own saved first solve. The host and extension have separate storage. Practice boards never affect daily results.
+In Messages, open + and choose DailyDuel. Tap Share today’s puzzle to insert a draft or play first and share your result. Tap a received message to reopen that exact UTC day's board. After both solves, fewer tries wins. Send your result back for the other player to compare. Each result includes only the version, UTC day, board number and try count. The reserved .example URL is an internal payload with no web fallback. Results are self-reported. The extension compares a received score with its own saved first solve. The host and extension have separate storage. Practice boards never affect daily results.
 
 Three boards repeat every three UTC days with fresh scores. Each undo or restart after a move adds a try. Hints are free. All monsters start face-up in Attack Position. Tap an ally then a foe or the direct attack button. Long-press a monster to inspect its artwork and base stats. The larger number is current ATK. Each ally attacks once. A weaker monster falls and its controller loses the ATK difference. Equal ATK destroys both. Normal Spells precede attacks. Rush can also be played between attacks. No summons, chains, responses, damage-step activations, position changes or other phases are simulated.
+
+## The last draw
+
+[Play in a browser](https://bhianerd.github.io/DailyDuel/) or choose **The last draw** in the app or Messages. This is the final turn of Duel 1 from [Perez versus Lopez, Round 10 at the 100th YCS](https://yugiohblog.konami.com/2012/ycs/12-03-100th/round-10-feature-match-david-lopez-vs-gabriel-perez/). The published attack dealt enough damage to win. The report calls it exactly 1,600 but the card effect produces 2,000 in the engine.
+
+The three daily boards remain native. The tournament puzzle uses a standalone [web app](docs/) in WKWebView. GitHub Pages serves the docs folder. Both iOS targets ship a copy for offline fallback. A challenge or result opens this specific match. Only Messages can insert a draft, and the player sends it. Browser sharing uses the system share sheet where supported. Scores are local to each web origin and container. The alternative trade is unscored. No server verifies scores.
+
+Run `node Tests/web.cjs` for four winning lines and two failures against the actual engine. For the DOM tests use Node 22+ and `npm install --prefix .build/web-tests --ignore-scripts jsdom@26.1.0`, then `NODE_PATH=.build/web-tests/node_modules node Tests/web-ui.cjs`. A browser can open docs/index.html directly. See [engine source and license notes](ThirdParty/README.md).
 
 ## Card references
 

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<title>DailyDuel · The last draw</title>
+<link rel="stylesheet" href="match.css">
+<script defer src="vendor/core.js"></script><script defer src="engine.js"></script><script defer src="match.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="i101" viewBox="0 0 64 64">
+<path fill="#fff" d="M32 4Q36 26 57 29Q37 33 32 57Q27 33 6 30Q27 26 32 4Z"/>
+<path d="M26 32v2m11-2v2M8 9v10m-5-5h10m40 27v12m-6-6h12"/>
+</symbol>
+<symbol id="i102" viewBox="0 0 64 64">
+<path fill="#f9ad52" d="M10 28L9 7L25 19Q31 17 39 19L55 7L54 30C66 68 0 68 10 28Z"/>
+<path d="M20 33v3m23-3v3M27 42q3 4 5 0q3 4 5 0M1 37l10 2m-9 6 10-2m51-6-10 2m9 6-10-2"/>
+</symbol>
+<symbol id="i103" viewBox="0 0 64 64">
+<path fill="#fff" d="M8 15h30V6l20 15-20 15V26H8Z"/>
+<path fill="#ffd45d" d="M56 49H26v9L6 43l20-15v10h30Z"/>
+</symbol>
+<symbol id="i104" viewBox="0 0 64 64">
+<path fill="#acb6ea" d="M12 22Q1 19 6 7L20 15Q32 8 44 15L58 7Q62 20 52 22C66 69 0 69 12 22Z"/>
+<ellipse cx="32" cy="44" rx="21" ry="12" fill="#e6eaff"/>
+<path fill="#fff" d="M24 38L32 14L40 38Z"/>
+<path d="M14 25l7 3m29-3-7 3M23 46v2m18-2v2"/>
+</symbol>
+<symbol id="i105" viewBox="0 0 64 64">
+<circle cx="32" cy="41" r="16" fill="#29234c"/>
+<path fill="#9c68ef" d="M5 35L17 27L30 4L51 12L37 15L48 27L59 35Z"/>
+<path d="M20 26h25" stroke="#ffc944"/><path d="M25 41v3m14-3v3" stroke="#ffe059"/>
+</symbol>
+</defs></svg>
+<main>
+<header><div><small id="eyebrow">100th YCS · Round 10 · Duel 1</small><h1>The last draw</h1></div><button id="restart" disabled>↻ Restart</button></header>
+<p id="intro">You’re Gabriel Perez. You just drew <b>Creature Swap</b>. Win this turn.</p>
+<div id="compare" hidden></div>
+<div class="side rival"><div class="life">David Lopez <i id="red"></i><b id="opp">1,600 LP</b></div><div id="rival" class="row"></div></div>
+<div id="guide" role="status" aria-live="polite">Loading duel engine…</div>
+<div class="side you"><div id="mine" class="row"></div><div class="life">You <i id="blue"></i><b id="me">1,600 LP</b></div></div>
+<div id="play">
+<div class="rail"><small>Your hand</small><span id="remaining"></span></div>
+<div id="hand"></div>
+</div>
+<section id="result" hidden aria-live="polite"></section>
+<nav><button id="hint" disabled>Hint</button><button id="reveal" disabled>Match reveal</button><button id="share" hidden>Challenge</button></nav>
+<div id="hintText" hidden></div>
+<section id="actual" hidden>
+<h2>What Perez did</h2>
+<p>He summoned Effect Veiler, traded it for Rush Rhino and attacked Veiler to win Duel 1.</p>
+<p>Konami’s report lists 1,600 damage. Rhino’s attack bonus makes that 2,000 against Veiler in the engine. Giving away Kinka-byo would yield exactly 1,600.</p>
+<button id="other">Try the other trade</button>
+</section>
+<details><summary>Card effects &amp; puzzle rules</summary>
+<p><b>Creature Swap</b> trades one monster chosen by each player. The traded monsters stay in their current battle positions.</p>
+<p><b>Rush Rhino</b> gains 400 ATK during the Damage Step when it attacks. <b>Chaos Sorcerer</b> has 2,300 ATK.</p>
+<p>All monsters are in Attack Position. Attack a weaker monster to deal the difference. No direct attack while a rival monster remains.</p>
+<p>This reconstruction offers one summon, an optional trade and one attack. Lopez’s original choice is fixed. Kinka-byo’s revival is declined. Other effects, responses, and later turns are outside the puzzle. The alternate trade is practice only.</p>
+<p>Your first solve is saved on this device. Restarting after a move costs one try. Hints and the reveal are free. Scores are informal.</p>
+</details>
+<footer>March 25, 2012 · <a href="https://yugiohblog.konami.com/2012/ycs/12-03-100th/round-10-feature-match-david-lopez-vs-gabriel-perez/">Match report (spoilers)</a>
+<br>EDOPro · <a href="https://github.com/bhianerd/DailyDuel/tree/main/ThirdParty">Source &amp; licenses</a> · AGPL v3+ · No warranty</footer>
+</main></body></html>
