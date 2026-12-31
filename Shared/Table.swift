@@ -52,7 +52,7 @@ struct Table: View {
                                 .font(.headline).foregroundStyle(ink)
                                 .frame(maxWidth: .infinity).padding(10).background(mint)
                         }.clipShape(RoundedRectangle(cornerRadius: 18))
-                    }.buttonStyle(.plain)
+                    }.buttonStyle(.plain).accessibilityIdentifier("play")
                     if let incoming = game.incoming, incoming.score != nil { Text(incoming.caption) }
                     if let insert = game.insert {
                         Button("Challenge a friend") { insert(Challenge()) }.buttonStyle(.bordered)
@@ -112,12 +112,12 @@ struct Table: View {
                     Text(field.returned == nil ? "SPELL" : "USED").font(.caption.bold())
                 }.padding(12).background(.indigo.opacity(0.45), in: .rect(cornerRadius: 14))
                 .overlay(RoundedRectangle(cornerRadius: 14).stroke(casting ? mint : .clear, lineWidth: 2))
-            }.disabled(field.returned != nil).opacity(field.returned == nil ? 1 : 0.65)
+            }.accessibilityIdentifier("spell").disabled(field.returned != nil).opacity(field.returned == nil ? 1 : 0.65)
             if let selected {
                 Button(field.present.contains(.sentinel) ? "Attack Tide Guard" : "Attack directly for \(selected.power)") {
                     game.duel.attack(selected)
                     clear()
-                }.buttonStyle(.borderedProminent).foregroundStyle(ink)
+                }.accessibilityIdentifier("attack").buttonStyle(.borderedProminent).foregroundStyle(ink)
             } else {
                 Text(casting ? "Tap any monster to return it." : field.log).font(.callout)
             }
@@ -163,7 +163,7 @@ struct Table: View {
             }.padding(.vertical, 10).frame(maxWidth: 165)
             .background(LinearGradient(colors: [color.opacity(0.28), ink], startPoint: .topLeading, endPoint: .bottomTrailing), in: .rect(cornerRadius: 16))
             .overlay(RoundedRectangle(cornerRadius: 16).stroke(active ? mint : color.opacity(0.5), lineWidth: active ? 3 : 1))
-        }.buttonStyle(.plain).disabled(field.over || !present || (!casting && !ready))
+        }.buttonStyle(.plain).accessibilityIdentifier(unit.rawValue).disabled(field.over || !present || (!casting && !ready))
             .opacity(present && !field.spent.contains(unit) ? 1 : 0.5)
     }
 }

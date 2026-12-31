@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   ios:
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -14,3 +14,11 @@ jobs:
         run: bash test.sh
       - name: Build app and Messages extension without signing
         run: bash build.sh
+      - name: Play through practice on iPhone
+        run: bash practice.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DailyDuel-iPhone
+          retention-days: 1
+          path: screenshots/*.png
+          if-no-files-found: error

@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		3D5C93A85F211C0357017606 /* MessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */; };
+		46B60F1A0D51C6B0FE140644 /* PracticeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144C9C3C615AA465F28FE22E /* PracticeTests.swift */; };
 		57B0033DE03795355EECD673 /* Table.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449DF171014764CCCD746EDD /* Table.swift */; };
 		73106F3CED61A51A2C3381A6 /* Duel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602DB5D3A28B07E889DBA19 /* Duel.swift */; };
 		96915F409BDABF708769BCF2 /* Duel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602DB5D3A28B07E889DBA19 /* Duel.swift */; };
@@ -23,6 +24,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = FAD7BAC465B1111750B94093;
 			remoteInfo = DuelMessages;
+		};
+		5AD0768A3D02951CB20BD5A1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6FF3438916D4AE59D5308055 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CABEF010A6960291A58BB36F;
+			remoteInfo = DailyDuel;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -41,6 +49,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		026DD20B5669DE06E9549B8E /* PracticeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PracticeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		144C9C3C615AA465F28FE22E /* PracticeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeTests.swift; sourceTree = "<group>"; };
 		1602DB5D3A28B07E889DBA19 /* Duel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Duel.swift; sourceTree = "<group>"; };
 		38288CA047BE5B4EF0F4E32F /* MessagesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesViewController.swift; sourceTree = "<group>"; };
 		449DF171014764CCCD746EDD /* Table.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Table.swift; sourceTree = "<group>"; };
@@ -74,6 +84,7 @@
 				2907A79E0BABD92EE3DA6829 /* App */,
 				4D2B07C754D06543FB335F65 /* Messages */,
 				B9411456B8CC250D9D13B7FD /* Shared */,
+				FC88AD7A8615E44226EEB314 /* UITests */,
 				EAA67A386911932ED5274FE5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -92,8 +103,17 @@
 			children = (
 				E5B248C71536A7818B4D6166 /* DailyDuel.app */,
 				6C7BBE0E70DE03AF9EA76264 /* DuelMessages.appex */,
+				026DD20B5669DE06E9549B8E /* PracticeTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FC88AD7A8615E44226EEB314 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				144C9C3C615AA465F28FE22E /* PracticeTests.swift */,
+			);
+			path = UITests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -117,6 +137,24 @@
 			productName = DailyDuel;
 			productReference = E5B248C71536A7818B4D6166 /* DailyDuel.app */;
 			productType = "com.apple.product-type.application";
+		};
+		CAE492AD6F2866883C10F792 /* PracticeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C32F934BB700773C5EBB775 /* Build configuration list for PBXNativeTarget "PracticeTests" */;
+			buildPhases = (
+				FCD4FEFB614CC6F6534C9BD5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				69E79C1608233ADB686EE1C9 /* PBXTargetDependency */,
+			);
+			name = PracticeTests;
+			packageProductDependencies = (
+			);
+			productName = PracticeTests;
+			productReference = 026DD20B5669DE06E9549B8E /* PracticeTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		FAD7BAC465B1111750B94093 /* DuelMessages */ = {
 			isa = PBXNativeTarget;
@@ -144,6 +182,9 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					CAE492AD6F2866883C10F792 = {
+						TestTargetID = CABEF010A6960291A58BB36F;
+					};
 				};
 			};
 			buildConfigurationList = 24410148E69C48F2402B9AF2 /* Build configuration list for PBXProject "DailyDuel" */;
@@ -162,6 +203,7 @@
 			targets = (
 				CABEF010A6960291A58BB36F /* DailyDuel */,
 				FAD7BAC465B1111750B94093 /* DuelMessages */,
+				CAE492AD6F2866883C10F792 /* PracticeTests */,
 			);
 		};
 /* End PBXProject section */
@@ -187,9 +229,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FCD4FEFB614CC6F6534C9BD5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46B60F1A0D51C6B0FE140644 /* PracticeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		69E79C1608233ADB686EE1C9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CABEF010A6960291A58BB36F /* DailyDuel */;
+			targetProxy = 5AD0768A3D02951CB20BD5A1 /* PBXContainerItemProxy */;
+		};
 		9CB1102B37E66C7F460DCDAB /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = FAD7BAC465B1111750B94093 /* DuelMessages */;
@@ -279,6 +334,40 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.abhi.DailyDuel;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0ECB43F37002EE8643AFE99D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhi.DailyDuel.PracticeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DailyDuel;
+			};
+			name = Release;
+		};
+		49E35EECB3DE0E54D741C49A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhi.DailyDuel.PracticeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DailyDuel;
 			};
 			name = Debug;
 		};
@@ -421,6 +510,15 @@
 			buildConfigurations = (
 				06D61EAD8295B9EFE3352C59 /* Debug */,
 				603D451D42910EF5C7F1CE44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C32F934BB700773C5EBB775 /* Build configuration list for PBXNativeTarget "PracticeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49E35EECB3DE0E54D741C49A /* Debug */,
+				0ECB43F37002EE8643AFE99D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

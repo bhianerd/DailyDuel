@@ -38,11 +38,23 @@ targets:
         NSExtension:
           NSExtensionPointIdentifier: com.apple.message-payload-provider
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).MessagesViewController
+  PracticeTests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.abhi.DailyDuel.PracticeTests
+      GENERATE_INFOPLIST_FILE: YES
+      TEST_TARGET_NAME: DailyDuel
+    dependencies:
+      - target: DailyDuel
 schemes:
   DailyDuel:
     build:
       targets:
         DailyDuel: all
+    test:
+      targets: [PracticeTests]
   DuelMessages:
     build:
       targets:
